@@ -1,0 +1,1 @@
+https://cdn-graphql-v4.kumparan.com/query?operationName=FindStoryBySlug&variables=%7B%22slug%22%3A%22kata-armand-maulana-dan-badai-soal-kafe-setop-putar-lagu-hits-karena-royalti-25ZsrZ8kPta%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%22ddc650b3799caa2c56a7abb5103bae13c3875955741b4ac257513c1fb4232a0e%22%7D%7D&cache-ttl=10
